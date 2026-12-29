@@ -1,0 +1,23 @@
+{
+  "appId": "com.rastarush.game",
+  "appName": "रास्ता रश",
+  "webDir": "dist",
+  "backgroundColor": "#0e1726",
+  "android": {
+    "backgroundColor": "#0e1726",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0e1726",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0e1726"
+    }
+  }
+}

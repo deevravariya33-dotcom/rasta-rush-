@@ -1,0 +1,6 @@
+{
+  "name": "रास्ता रश",
+  "description": "गड्ढों के ऊपर कूदो और हर लेवल के साथ बढ़ती रफ़्तार में अपना सर्वश्रेष्ठ स्कोर बनाओ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

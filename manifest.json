@@ -1,0 +1,19 @@
+{
+  "name": "रास्ता रश",
+  "short_name": "रास्ता रश",
+  "description": "गड्ढों के ऊपर कूदो और हर लेवल के साथ बढ़ती रफ़्तार में अपना सर्वश्रेष्ठ स्कोर बनाओ।",
+  "lang": "hi",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0e1726",
+  "theme_color": "#0e1726",
+  "icons": [
+    {
+      "src": "/src/assets/images/rasta_rush_icon_1798518386507.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
